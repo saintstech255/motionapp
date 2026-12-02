@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- everything is clipped to a circle -->
+    <group>
+        <clip-path android:pathData="M60,60m-60,0a60,60 0 1,1 120,0a60,60 0 1,1 -120,0" />
+        <path android:fillColor="#3A1A2E" android:pathData="M0,0h120v120h-120z" />
+        <!-- shirt -->
+        <path android:fillColor="#FF8A3D" android:pathData="M14,126 C14,96 36,86 60,86 C84,86 106,96 106,126 Z" />
+        <!-- neck -->
+        <path android:fillColor="#D9A57A" android:pathData="M50,70 L70,70 L70,90 C66,94 54,94 50,90 Z" />
+        <!-- head -->
+        <path android:fillColor="#F2C6A0" android:pathData="M60,52m-22,0a22,22 0 1,1 44,0a22,22 0 1,1 -44,0" />
+        <!-- short hair -->
+        <path android:fillColor="#2B1A12" android:pathData="M37,50 C35,28 85,26 83,50 C80,42 72,36 60,36 C48,36 40,42 37,50 Z" />
+        <!-- eyes -->
+        <path android:fillColor="#2B1A12" android:pathData="M51,54m-2.2,0a2.2,2.2 0 1,1 4.4,0a2.2,2.2 0 1,1 -4.4,0" />
+        <path android:fillColor="#2B1A12" android:pathData="M69,54m-2.2,0a2.2,2.2 0 1,1 4.4,0a2.2,2.2 0 1,1 -4.4,0" />
+        <!-- smile -->
+        <path android:strokeColor="#9A5B3C" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M53,63 C57,67 63,67 67,63" />
+    </group>
+</vector>

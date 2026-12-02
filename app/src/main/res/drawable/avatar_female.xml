@@ -1,0 +1,25 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <group>
+        <clip-path android:pathData="M60,60m-60,0a60,60 0 1,1 120,0a60,60 0 1,1 -120,0" />
+        <path android:fillColor="#3A1A2E" android:pathData="M0,0h120v120h-120z" />
+        <!-- long hair behind -->
+        <path android:fillColor="#5A2340" android:pathData="M32,54 C30,22 90,22 88,54 L94,100 C80,108 40,108 26,100 Z" />
+        <!-- top -->
+        <path android:fillColor="#FF3D81" android:pathData="M14,126 C14,96 36,86 60,86 C84,86 106,96 106,126 Z" />
+        <!-- neck -->
+        <path android:fillColor="#D9A57A" android:pathData="M51,70 L69,70 L69,90 C65,94 55,94 51,90 Z" />
+        <!-- head -->
+        <path android:fillColor="#F2C6A0" android:pathData="M60,52m-21,0a21,21 0 1,1 42,0a21,21 0 1,1 -42,0" />
+        <!-- fringe -->
+        <path android:fillColor="#5A2340" android:pathData="M38,50 C36,26 84,24 82,50 C76,42 68,34 58,34 C50,38 44,44 38,50 Z" />
+        <!-- eyes -->
+        <path android:fillColor="#2B1A12" android:pathData="M51,55m-2.2,0a2.2,2.2 0 1,1 4.4,0a2.2,2.2 0 1,1 -4.4,0" />
+        <path android:fillColor="#2B1A12" android:pathData="M69,55m-2.2,0a2.2,2.2 0 1,1 4.4,0a2.2,2.2 0 1,1 -4.4,0" />
+        <!-- smile -->
+        <path android:strokeColor="#C2506B" android:strokeWidth="2" android:strokeLineCap="round" android:pathData="M53,64 C57,68 63,68 67,64" />
+    </group>
+</vector>
